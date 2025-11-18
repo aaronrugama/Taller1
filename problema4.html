@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="problema1.html">Costo de entrada al parque</a></li>
+                <li><a href="problema2.html">Código de empleado</a></li>
+                <li><a href="problema3.html">Cálculo de pendiente</a></li>
+                <li><a href="problema4.html">Estado del clima</a></li>
+            </ul>
+        </nav>
+    </header>
+        <main>
+        <h1>Estado del clima</h1>
+        <p>Introduce la temperatura y la humedad relativa del ambiente:</p>
+
+        <form id="formClima">
+            <label for="temperatura">Temperatura (°C):</label>
+            <input type="number" id="temperatura" name="temperatura" required>
+            <label for="humedad">Humedad relativa (%):</label>
+            <input type="number" id="humedad" name="humedad" required>
+            <button type="button" onclick="determinarClima()">Ver clima</button>
+        </form>
+
+        <p id="resultadoClima"></p>
+    </main>
+    <footer>
+        <p> &copy; 2025 - Todos los derechos reservafor</p>
+    </footer>
+</body>
+</html>

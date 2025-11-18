@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendiente de una recta</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="problema1.html">Costo de entrada al parque</a></li>
+                <li><a href="problema2.html">Código de empleado</a></li>
+                <li><a href="problema3.html">Cálculo de pendiente</a></li>
+                <li><a href="problema4.html">Estado del clima</a></li>
+            </ul>
+        </nav>
+    </header>
+     <main>
+        <h1>Cálculo de la pendiente</h1>
+        <p>Introduce las coordenadas de los dos puntos:</p>
+
+        <form id="formPendiente">
+            <label for="x1">x1:</label>
+            <input type="number" id="x1" name="x1" required>
+            <label for="y1">y1:</label>
+            <input type="number" id="y1" name="y1" required>
+            <br><br>
+            <label for="x2">x2:</label>
+            <input type="number" id="x2" name="x2" required>
+            <label for="y2">y2:</label>
+            <input type="number" id="y2" name="y2" required>
+            <button type="button" onclick="calcularPendiente()">Calcular pendiente</button>
+        </form>
+
+        <p id="resultadoPendiente"></p>
+    </main>
+
+    <footer>
+        <p> &copy; 2025 - Todos los derechos reservafor</p>
+    </footer>
+</body>
+</html>
